@@ -1,6 +1,6 @@
 <h1>Hi, I'm Carlos! 
 
-<h2>👨‍💻 Information Technology Projects:</h2>
+<h2>👨‍💻 Projects:</h2>
 
   - [optical-inventory-management](https://github.com/MaciasCarlos/optical-inventory-management)
   - [Active Directory Home Lab](https://github.com/MaciasCarlos/ActiveDirectoryLab)  
